@@ -1,4 +1,4 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22ZBates24%22%2C%22name%22%3A%22Zachary%20Bates%22%2C%22email%22%3A%22zachary.t.bates24%40gmail.com%22%2C%22linkedin%22%3A%22%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22%22%2C%22themeIdx%22%3A4%2C%22skills%22%3A%5B%22Computer%20Hardware%22%2C%22Operating%20Systems%22%2C%22Storage%20Devices%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Military%22%2C%22CDL%20Class%20A%22%5D%2C%22customHeadlines%22%3A%5B%22Military%22%2C%22CDL%20Class%20A%22%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22Perform%20Network%20Analysis%22%2C%22desc%22%3A%22%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22in_progress%22%7D%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22ZBates24%22%2C%22name%22%3A%22Zachary%20Bates%22%2C%22email%22%3A%22zachary.t.bates24%40gmail.com%22%2C%22linkedin%22%3A%22%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22%22%2C%22themeIdx%22%3A4%2C%22skills%22%3A%5B%22Computer%20Hardware%22%2C%22Operating%20Systems%22%2C%22Storage%20Devices%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Military%22%2C%22CDL%20Class%20A%22%5D%2C%22customHeadlines%22%3A%5B%22Military%22%2C%22CDL%20Class%20A%22%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22Perform%20Network%20Analysis%22%2C%22desc%22%3A%22%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22in_progress%22%7D%2C%7B%22name%22%3A%22Perform%20Network%20Troubleshooting%22%2C%22desc%22%3A%22%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22in_progress%22%7D%2C%7B%22name%22%3A%22Perform%20a%20Clean%20Installation%20of%20Windows%2010%22%2C%22desc%22%3A%22%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22in_progress%22%7D%2C%7B%22name%22%3A%22Use%20Operating%20System%20Tools%20and%20Features%22%2C%22desc%22%3A%22%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22in_progress%22%7D%2C%7B%22name%22%3A%22Configure%20Printers%20and%20External%20Devices%22%2C%22desc%22%3A%22%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22in_progress%22%7D%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
 <div align="center">
 
@@ -36,6 +36,10 @@
 | Lab / Project | Description | Status | Link |
 |---|---|---|---|
 | Perform Network Analysis | — | 🔄 In Progress | — |
+| Perform Network Troubleshooting | — | 🔄 In Progress | — |
+| Perform a Clean Installation of Windows 10 | — | 🔄 In Progress | — |
+| Use Operating System Tools and Features | — | 🔄 In Progress | — |
+| Configure Printers and External Devices | — | 🔄 In Progress | — |
 
 </details>
 
